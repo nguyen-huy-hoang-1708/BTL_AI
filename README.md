@@ -79,7 +79,7 @@ flowchart TD
 ### Bước 1: Clone Repository
 
 ```bash
-git clone https://github.com/[your-username]/BTL_AI.git
+git clone https://github.com/nguyen-huy-hoang-1708/BTL_AI.git
 cd BTL_AI
 ```
 
@@ -103,7 +103,7 @@ Do dữ liệu quá lớn (>1GB), không thể upload lên GitHub. Vui lòng:
 ### Bước 4: Chạy Notebook
 
 ```bash
-jupyter notebook notebooks/bản_đã_chạy.ipynb
+jupyter notebook notebooks/final_santander_3thuatoan.ipynb
 ```
 
 Hoặc trên Kaggle:
